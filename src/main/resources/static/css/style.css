@@ -1,0 +1,55 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f7e9e9, #ffe6e6);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #5c1a1a;
+    margin-top: 40px;
+}
+
+.calculator {
+    background: #fff;
+    width: 350px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+input, select, button {
+    padding: 12px;
+    margin: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #a83232;
+}
+
+button {
+    background: #a83232;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+button:hover {
+    background: #8b2a2a;
+}
+
+.result {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #a83232;
+    font-weight: bold;
+}
